@@ -1,0 +1,40 @@
+name: Actualizar versiones.json
+
+on:
+  release:
+    types: [published, edited, created, released, deleted]
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: versiones
+  cancel-in-progress: false
+
+jobs:
+  versiones:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Herramienta para leer APK (aapt)
+        run: |
+          if ! command -v aapt2 >/dev/null && ! ls ${ANDROID_HOME:-/usr/local/lib/android/sdk}/build-tools/*/aapt2 >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq aapt
+          fi
+
+      - name: Leer versiones de los APK publicados
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SALIDA: versiones.json
+        run: python3 .github/scripts/generar_versiones.py
+
+      - name: Guardar si cambio
+        run: |
+          git config user.name "versiones-bot"
+          git config user.email "versiones-bot@users.noreply.github.com"
+          git add versiones.json
+          git diff --cached --quiet || (git commit -m "versiones.json actualizado" && git push)

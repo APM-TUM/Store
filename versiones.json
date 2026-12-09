@@ -1,0 +1,64 @@
+{
+ "com.aviso.pagos": {
+  "code": 40,
+  "name": "1.2.30"
+ },
+ "com.aviso.pagos.plus": {
+  "code": 1,
+  "name": "1.1.1"
+ },
+ "com.aviso.pagos.plus.altavoz": {
+  "code": 1,
+  "name": "1.1.1"
+ },
+ "com.minegocio.app": {
+  "code": 4,
+  "name": "1.1.4"
+ },
+ "com.mitiendita.app": {
+  "code": 4,
+  "name": "1.1.4"
+ },
+ "com.tum.tumstore": {
+  "code": 6,
+  "name": "1.1.6"
+ },
+ "_assets": {
+  "App2/AvisoPagos.apk": {
+   "firma": "849032251:2026-12-08T06:09:03Z:3083850",
+   "paquete": "com.aviso.pagos",
+   "code": 40,
+   "name": "1.2.30"
+  },
+  "App3/MiTiendita.apk": {
+   "firma": "687252208:2026-10-29T03:44:08Z:22856360",
+   "paquete": "com.mitiendita.app",
+   "code": 4,
+   "name": "1.1.4"
+  },
+  "App4/MiNegocio.apk": {
+   "firma": "687277270:2026-10-29T03:55:10Z:22572452",
+   "paquete": "com.minegocio.app",
+   "code": 4,
+   "name": "1.1.4"
+  },
+  "App5/AvisoPagosPlus.apk": {
+   "firma": "703801529:2026-11-03T01:16:39Z:342424",
+   "paquete": "com.aviso.pagos.plus",
+   "code": 1,
+   "name": "1.1.1"
+  },
+  "App6/AvisoPagosPlusAltavoz.apk": {
+   "firma": "703977019:2026-11-03T02:30:44Z:314184",
+   "paquete": "com.aviso.pagos.plus.altavoz",
+   "code": 1,
+   "name": "1.1.1"
+  },
+  "Version/ATUMStore.apk": {
+   "firma": "752631786:2026-11-15T22:58:35Z:319276",
+   "paquete": "com.tum.tumstore",
+   "code": 6,
+   "name": "1.1.6"
+  }
+ }
+}

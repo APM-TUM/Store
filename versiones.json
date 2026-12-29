@@ -1,7 +1,7 @@
 {
  "com.aviso.pagos": {
-  "code": 44,
-  "name": "1.2.34"
+  "code": 45,
+  "name": "1.2.35"
  },
  "com.aviso.pagos.plus": {
   "code": 1,
@@ -25,10 +25,10 @@
  },
  "_assets": {
   "App2/AvisoPagos.apk": {
-   "firma": "922980985:2026-12-22T17:35:02Z:3237364",
+   "firma": "966326714:2026-12-29T16:59:52Z:3236792",
    "paquete": "com.aviso.pagos",
-   "code": 44,
-   "name": "1.2.34"
+   "code": 45,
+   "name": "1.2.35"
   },
   "App3/MiTiendita.apk": {
    "firma": "687252208:2026-10-29T03:44:08Z:22856360",
